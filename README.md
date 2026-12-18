@@ -52,6 +52,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3525-find-x-value-of-array-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -81,6 +82,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3903-smallest-stable-index-i) |
 ## Hash Table
 |  |
@@ -127,6 +129,7 @@
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3693-climbing-stairs-ii) |
@@ -358,4 +361,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1352-product-of-the-last-k-numbers) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
