@@ -7,6 +7,7 @@
 | [0070-climbing-stairs](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -185,6 +186,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1267-count-servers-that-communicate) |
@@ -231,6 +233,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -311,6 +314,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Farhanali367/DSA-tracking-Repo/tree/master/3331-find-subtree-sizes-after-changes) |
